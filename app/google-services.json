@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873314235075",
+    "project_id": "otobustakip-7b55b",
+    "storage_bucket": "otobustakip-7b55b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873314235075:android:f25f190a14dee4299e6876",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeIFVZcPu85qhLT7sZTEV9lAv6Ovb7uro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
